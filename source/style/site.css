@@ -53,17 +53,28 @@ button { font: inherit; }
 .chevron { width: 10px; height: 7px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; transition: transform .18s ease; }
 .nav-item.is-open .chevron { transform: rotate(180deg); }
 .dropdown {
-  position: absolute; top: calc(100% - 1px); left: -17px; width: 282px; padding: 12px;
-  border: 1px solid rgba(255,255,255,.09); border-radius: 0 0 10px 10px; background: #111514;
-  box-shadow: 0 18px 42px rgba(0,0,0,.26); opacity: 0; visibility: hidden; pointer-events: none;
+  position: absolute; top: calc(100% - 1px); left: -17px; width: 320px; padding: 16px;
+  border: 1px solid rgba(255,255,255,.1); border-radius: 0 0 14px 14px;
+  background: radial-gradient(ellipse at 12% 0%, rgba(10,170,79,.12), transparent 58%), #101311;
+  box-shadow: 0 22px 52px rgba(0,0,0,.34); counter-reset: menu-item; opacity: 0; visibility: hidden; pointer-events: none;
   transform: translateY(7px); transition: opacity .16s ease, transform .16s ease, visibility .16s ease;
 }
+.dropdown::before { content: ""; position: absolute; top: -1px; left: 14px; right: 14px; height: 2px; background: linear-gradient(90deg, var(--green), rgba(10,170,79,0)); }
 .dropdown--right { left: auto; right: -16px; }
-.dropdown-kicker { margin: 2px 8px 8px; color: #9ea9a3; font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-.dropdown a { display: block; padding: 10px 9px; border-radius: 6px; text-decoration: none; }
-.dropdown a:hover, .dropdown a:focus-visible { outline: none; background: rgba(255,255,255,.075); }
-.dropdown strong { display: block; color: #f7faf8; font-size: 13px; font-weight: 650; }
-.dropdown span { display: block; margin-top: 3px; color: #aab4af; font-size: 11px; line-height: 1.4; }
+.dropdown-kicker { display: flex; align-items: center; gap: 8px; margin: 0 8px 11px; color: #a9b5ae; font-size: 10px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+.dropdown-kicker::before { content: ""; width: 7px; height: 7px; border-radius: 2px; background: var(--green); box-shadow: 0 0 12px rgba(10,170,79,.55); }
+.dropdown a {
+  counter-increment: menu-item; position: relative; display: grid; grid-template-columns: 34px minmax(0,1fr) 16px;
+  align-items: center; min-height: 58px; margin: 4px 0; padding: 8px 10px; border: 1px solid rgba(255,255,255,.065);
+  border-radius: 9px; background: linear-gradient(105deg, rgba(255,255,255,.055), rgba(255,255,255,.018));
+  text-decoration: none; transition: border-color .16s ease, background .16s ease, transform .16s ease;
+}
+.dropdown a::before { content: counter(menu-item, decimal-leading-zero); grid-column: 1; grid-row: 1 / 3; width: 27px; height: 27px; display: grid; place-items: center; border-radius: 7px; background: rgba(10,170,79,.14); color: #72e69c; font-size: 10px; font-weight: 750; letter-spacing: .03em; }
+.dropdown a::after { content: "↗"; grid-column: 3; grid-row: 1 / 3; justify-self: end; color: #8b9991; font-size: 15px; transition: color .16s ease, transform .16s ease; }
+.dropdown a:hover, .dropdown a:focus-visible { outline: none; border-color: rgba(68,214,121,.42); background: linear-gradient(105deg, rgba(10,170,79,.14), rgba(255,255,255,.035)); transform: translateX(2px); }
+.dropdown a:hover::after, .dropdown a:focus-visible::after { color: #7beca1; transform: translate(1px,-1px); }
+.dropdown strong { grid-column: 2; grid-row: 1; align-self: end; display: block; color: #f7faf8; font-size: 13px; font-weight: 650; line-height: 1.25; }
+.dropdown span { grid-column: 2; grid-row: 2; align-self: start; display: block; margin-top: 3px; color: #aab4af; font-size: 11px; line-height: 1.35; }
 
 .header-actions { display: flex; align-items: center; gap: 16px; flex: 0 0 auto; }
 .store-button { min-width: 82px; min-height: 38px; display: inline-flex; align-items: center; justify-content: center; padding: 0 19px; border-radius: 5px; background: var(--green); color: #fff; text-decoration: none; font-size: 13px; font-weight: 700; transition: background .15s ease, transform .15s ease; }
