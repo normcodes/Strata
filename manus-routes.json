@@ -1,0 +1,7 @@
+{
+  "routes": [
+    { "path": "/", "title": "Strata" },
+    { "path": "/source/pages/product.html", "title": "Product preview | Strata" },
+    { "path": "/source/pages/account.html", "title": "Account preview | Strata" }
+  ]
+}

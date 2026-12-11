@@ -1,18 +1,23 @@
 # Strata project structure
 
-Use this layout when rebuilding the Strata storefront:
+Use this layout for the Strata storefront:
 
 ```text
 .
 ├── .agentconfig
 ├── index.html                  # Static storefront homepage
-├── product.html                # Static filament product preview
-├── account.html                # Static account preview; no sign-in
+├── app.config.ts               # Project logo metadata
+├── architecture.md             # Site architecture and design system
+├── requirements.md             # Product requirements and acceptance checks
+├── manus-routes.json           # Static page route manifest
 ├── source/
 │   ├── java/
-│   │   └── javascripts/         # Local browser JavaScript
+│   │   └── animations/         # Local browser JavaScript
+│   ├── pages/
+│   │   ├── product.html        # Static filament product preview
+│   │   └── account.html        # Static account preview; no sign-in
 │   └── style/
-│       └── css/                 # Local stylesheets
+│       └── site.css            # Local stylesheets
 ├── assets/
 │   ├── data/                   # Reference notes and non-secret data
 │   ├── images/                 # Approved local image assets
