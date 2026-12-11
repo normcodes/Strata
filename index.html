@@ -6,7 +6,6 @@
   <meta name="description" content="Strata navigation header preview.">
   <title>Strata</title>
   <link rel="stylesheet" href="./source/style/site.css">
-  <script src="./source/java/animations/navigation.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#primary-navigation">Skip to navigation</a>
@@ -16,74 +15,21 @@
         <span class="brand-mark"><img src="./assets/images/strata-logo.png" alt=""></span>
         <span class="brand-wordmark">STRATA</span>
       </a>
+
       <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
         <ul class="nav-list">
-          <li class="nav-item nav-item--dropdown">
-            <button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="menu-products">Products <svg class="chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></button>
-            <div class="dropdown" id="menu-products" aria-label="Products menu">
-              <p class="dropdown-kicker">Build your setup</p>
-              <a href="./source/pages/product.html#printers"><strong>3D printers</strong><span>Explore printer categories</span></a>
-              <a href="./source/pages/product.html#materials"><strong>Materials</strong><span>Find a filament for the job</span></a>
-              <a href="./source/pages/product.html#accessories"><strong>Accessories</strong><span>Tools and add-ons</span></a>
-            </div>
-          </li>
-          <li class="nav-item nav-item--dropdown">
-            <button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="menu-filaments">Filaments <svg class="chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></button>
-            <div class="dropdown" id="menu-filaments" aria-label="Filaments menu">
-              <p class="dropdown-kicker">Material preview</p>
-              <a href="./source/pages/product.html#pla"><strong>PLA</strong><span>Everyday material preview</span></a>
-              <a href="./source/pages/product.html#petg"><strong>PETG</strong><span>Versatile material preview</span></a>
-              <a href="./source/pages/product.html#specialty"><strong>Specialty</strong><span>More material categories</span></a>
-            </div>
-          </li>
-          <li class="nav-item"><a class="nav-link" href="./source/pages/product.html#accessories">Accessories</a></li>
-          <li class="nav-item nav-item--dropdown">
-            <button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="menu-software">Software <svg class="chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></button>
-            <div class="dropdown" id="menu-software" aria-label="Software menu">
-              <p class="dropdown-kicker">Digital tools</p>
-              <a href="./source/pages/product.html#software"><strong>Strata Studio</strong><span>Software destination preview</span></a>
-              <a href="./source/pages/product.html#software"><strong>Downloads</strong><span>Tools and resources preview</span></a>
-            </div>
-          </li>
-          <li class="nav-item nav-item--dropdown">
-            <button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="menu-community">MakerWorld <svg class="chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></button>
-            <div class="dropdown" id="menu-community" aria-label="MakerWorld menu">
-              <p class="dropdown-kicker">Community preview</p>
-              <a href="./source/pages/product.html#community"><strong>Explore models</strong><span>Community destination preview</span></a>
-              <a href="./source/pages/product.html#community"><strong>Share a project</strong><span>Creator destination preview</span></a>
-            </div>
-          </li>
-          <li class="nav-item nav-item--dropdown nav-item--wide">
-            <button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="menu-business">Business &amp; Institution <svg class="chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></button>
-            <div class="dropdown" id="menu-business" aria-label="Business and institution menu">
-              <p class="dropdown-kicker">For teams</p>
-              <a href="./source/pages/product.html#business"><strong>Education</strong><span>Institution destination preview</span></a>
-              <a href="./source/pages/product.html#business"><strong>Business</strong><span>Team destination preview</span></a>
-            </div>
-          </li>
-          <li class="nav-item nav-item--dropdown">
-            <button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="menu-explore">Explore <svg class="chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></button>
-            <div class="dropdown" id="menu-explore" aria-label="Explore menu">
-              <p class="dropdown-kicker">Discover Strata</p>
-              <a href="./source/pages/product.html#overview"><strong>About Strata</strong><span>Brand destination preview</span></a>
-              <a href="./source/pages/product.html#overview"><strong>Stories &amp; guides</strong><span>Editorial destination preview</span></a>
-            </div>
-          </li>
-          <li class="nav-item nav-item--dropdown">
-            <button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="menu-support">Support <svg class="chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></button>
-            <div class="dropdown dropdown--right" id="menu-support" aria-label="Support menu">
-              <p class="dropdown-kicker">We're here to help</p>
-              <a href="./source/pages/product.html#support"><strong>Help center</strong><span>Support destination preview</span></a>
-              <a href="./source/pages/product.html#support"><strong>Contact</strong><span>Contact destination preview</span></a>
-            </div>
-          </li>
+          <li class="nav-item"><span class="nav-label">Products</span></li>
+          <li class="nav-item"><span class="nav-label">Software</span></li>
+          <li class="nav-item"><span class="nav-label">Explore</span></li>
+          <li class="nav-item"><span class="nav-label">Support</span></li>
         </ul>
       </nav>
+
       <div class="header-actions">
-        <a class="store-button" href="./source/pages/product.html#catalog">Store</a>
-        <a class="account-link" href="./source/pages/account.html" aria-label="Account preview">
+        <span class="store-button">Store</span>
+        <span class="account-icon" role="img" aria-label="Account">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5.5 20c.8-3.4 3.1-5.2 6.5-5.2s5.7 1.8 6.5 5.2"/></svg>
-        </a>
+        </span>
       </div>
     </div>
   </header>
