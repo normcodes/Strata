@@ -1,41 +1,12 @@
 # Strata storefront architecture
 
 ## Product and scope
-A lightweight static storefront preview centered on the Strata navigation bar. The header follows the supplied Bambu Lab reference's compact dark strip, white navigation, dropdown menus, account area, and green Store action, but uses Strata branding and the uploaded logo. The product and account destinations are clearly marked previews; they do not imply live catalog, identity, or commerce services.
+A lightweight static header prototype for Strata, modeled on the supplied dark Bambu Lab navigation reference. The home page contains only the compact dark header, Strata logo, white navigation, hover dropdowns, green Store action, and account icon. The unfinished content below the header has been removed. Product and account preview pages remain separate static destinations.
 
 ## Structure and runtime
-- `index.html` is the home page.
-- `source/pages/product.html` and `source/pages/account.html` are static preview pages.
-- `source/style/site.css` contains all local styles.
-- `source/java/animations/navigation.js` contains browser-only JavaScript for accessible menu behavior.
-- `assets/images/strata-logo.png` is the user-supplied logo.
-- `manus-routes.json` declares the served page routes; `app.config.ts` provides project branding metadata.
-- Python's built-in static HTTP server serves the project on the configured preview port. No framework, package manager, remote scripts, backend, database, or external service is needed.
+The root `index.html` renders the header. Preview pages are in `source/pages/`; shared styles are in `source/style/site.css`; browser interactions are in `source/java/animations/navigation.js`; the supplied logo is in `assets/images/strata-logo.png`. `manus-routes.json` declares routes. The site is served statically with Python's built-in HTTP server and requires no framework or dependencies. Application source is HTML, CSS, and JavaScript only; no TypeScript application file is used.
 
-## Design system
-**Design movement:** restrained industrial commerce, guided by the supplied reference rather than a pixel-for-pixel copy.
+## Design and interaction
+The reference supplies the visual direction: a compact black navigation band, high-contrast white labels, a vivid green Store action, and the user's own Strata mark instead of the reference company's branding. Menus open on desktop hover and keyboard focus. On touch-sized layouts the navigation stays visible without a hamburger/hide control; category buttons toggle their own dropdowns on tap. Escape and clicking outside close menus. Focus indicators remain visible and motion respects reduced-motion preferences.
 
-**Core principles:** compact navigation; clear hierarchy; accessible focus and touch states; avoid pretending placeholder destinations are working commerce features.
-
-**Color philosophy:** near-black header makes the menu feel precise and tool-like; high-contrast white labels keep navigation legible; Strata green marks the primary Store action; warm off-white surfaces keep preview pages calm.
-
-**Layout paradigm:** full-width horizontal masthead with a centered max-width content rail; dropdown panels anchor directly to their trigger; at narrow widths navigation becomes a collapsible touch menu.
-
-**Signature elements:** a light logo tile against the dark bar; subtle chevrons beside menu triggers; a bright green Store button.
-
-**Interaction philosophy:** hover and keyboard focus reveal desktop menus; click/tap toggles menus on small screens; Escape and outside clicks close menus; visible focus rings are retained.
-
-**Animation:** short opacity/translation transitions only; respect reduced-motion preferences.
-
-**Typography:** system sans-serif stack, compact medium-weight navigation, restrained letter spacing for the STRATA wordmark, and large but simple page headings. No remote fonts.
-
-**Brand essence:** a clear, precise identity for a making-oriented storefront; personality: considered, practical, confident.
-
-**Brand voice:** concise and useful. Example lines: “Explore the Strata preview.” “Choose a category to see what’s next.”
-
-**Wordmark and logo:** use the supplied printer-mark image beside a locally typeset STRATA wordmark; do not substitute the Bambu Lab logo.
-
-**Signature brand color:** vivid Strata green for the Store action.
-
-## Navigation behavior
-Top-level categories mirror the reference. Products, Filaments, Software, MakerWorld, Business & Institution, Explore, and Support have dropdowns; Accessories remains a direct link. The Store action points to the static product preview. Account points to a no-sign-in preview. Destination links are local and non-transactional.
+The Store, profile, product, and account destinations are visual previews only. There is no authentication, live inventory, cart, checkout, payment processing, or customer data connection. Supabase is not used.

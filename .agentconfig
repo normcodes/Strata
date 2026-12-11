@@ -6,7 +6,6 @@ Use this layout for the Strata storefront:
 .
 ├── .agentconfig
 ├── index.html                  # Static storefront homepage
-├── app.config.ts               # Project logo metadata
 ├── architecture.md             # Site architecture and design system
 ├── requirements.md             # Product requirements and acceptance checks
 ├── manus-routes.json           # Static page route manifest
