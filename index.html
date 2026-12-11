@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Strata navigation header preview.">
   <title>Strata</title>
-  <link rel="stylesheet" href="./source/style/site.css?v=bb76bf9">
+  <link rel="stylesheet" href="./source/style/site.css?v=white-menu-1">
+  <script src="./source/java/animations/navigation.js?v=white-menu-1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#primary-navigation">Skip to navigation</a>
@@ -18,10 +19,46 @@
 
       <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
         <ul class="nav-list">
-          <li class="nav-item"><span class="nav-label">Products</span></li>
-          <li class="nav-item"><span class="nav-label">Software</span></li>
-          <li class="nav-item"><span class="nav-label">Explore</span></li>
-          <li class="nav-item"><span class="nav-label">Support</span></li>
+          <li class="nav-item nav-item--dropdown">
+            <button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="menu-products">Products <svg class="chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></button>
+            <div class="dropdown" id="menu-products" aria-label="Products menu">
+              <p class="dropdown-kicker">Build your setup</p>
+              <div class="dropdown-tiles">
+                <div class="menu-tile"><strong>3D printers</strong><span>Explore Strata printer categories</span></div>
+                <div class="menu-tile"><strong>Print systems</strong><span>Find the right setup for your workspace</span></div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item nav-item--dropdown">
+            <button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="menu-software">Software <svg class="chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></button>
+            <div class="dropdown" id="menu-software" aria-label="Software menu">
+              <p class="dropdown-kicker">Digital tools</p>
+              <div class="dropdown-tiles">
+                <div class="menu-tile"><strong>Strata Studio</strong><span>Design and prepare your next project</span></div>
+                <div class="menu-tile"><strong>Downloads</strong><span>Tools, drivers, and resources</span></div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item nav-item--dropdown">
+            <button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="menu-explore">Explore <svg class="chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></button>
+            <div class="dropdown" id="menu-explore" aria-label="Explore menu">
+              <p class="dropdown-kicker">Discover Strata</p>
+              <div class="dropdown-tiles">
+                <div class="menu-tile"><strong>About Strata</strong><span>Learn about the Strata brand</span></div>
+                <div class="menu-tile"><strong>Stories &amp; guides</strong><span>Ideas and project inspiration</span></div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item nav-item--dropdown nav-item--right">
+            <button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="menu-support">Support <svg class="chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></button>
+            <div class="dropdown" id="menu-support" aria-label="Support menu">
+              <p class="dropdown-kicker">We're here to help</p>
+              <div class="dropdown-tiles">
+                <div class="menu-tile"><strong>Help center</strong><span>Answers and setup guidance</span></div>
+                <div class="menu-tile"><strong>Contact</strong><span>Get in touch with the Strata team</span></div>
+              </div>
+            </div>
+          </li>
         </ul>
       </nav>
 
