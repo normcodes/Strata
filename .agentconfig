@@ -1,0 +1,30 @@
+# Strata project structure
+
+Use this layout when rebuilding the Strata storefront:
+
+```text
+.
+├── .agentconfig
+├── index.html                  # Static storefront homepage
+├── product.html                # Static filament product preview
+├── account.html                # Static account preview; no sign-in
+├── source/
+│   ├── java/
+│   │   └── javascripts/         # Local browser JavaScript
+│   └── style/
+│       └── css/                 # Local stylesheets
+├── assets/
+│   ├── data/                   # Reference notes and non-secret data
+│   ├── images/                 # Approved local image assets
+│   └── icons/                  # Local icons
+└── data/                       # Optional project data files
+```
+
+## Working conventions
+
+- Keep the site standalone HTML, CSS, and JavaScript unless the project owner explicitly changes the stack.
+- Load styles and scripts from the local `source/` folders; do not add remote scripts by default.
+- Keep this storefront static unless the owner explicitly requests backend work. Do not add authentication, database calls, cart, checkout, payments, or order processing without explicit authorization.
+- Treat product entries and account screens as previews until real content and services are approved.
+- Store no passwords, API secrets, or private credentials in this repository.
+- Preserve the folder layout above when adding files; document any intentional changes here.
